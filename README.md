@@ -7,6 +7,9 @@
 [![Compare Apps](https://img.shields.io/badge/2026%20Comparison-vs%20Vita%20%26%20Microsoft-2ea44f?style=for-the-badge)](https://sumimahjong.hooosberg.com/compare)
 [![Platforms](https://img.shields.io/badge/iOS%20%26%20iPadOS-Native%20Swift-orange?style=for-the-badge)]()
 
+> [!NOTE]
+> **Official Documentation & Support Repository (Closed-Source App)**: This public repository hosts product documentation, feature comparisons, and App Store support/issue tracking for **Sumi Mahjong**. The native Swift iOS/iPadOS source code is proprietary and maintained privately.
+
 ---
 
 ## Why Sumi Mahjong?
